@@ -52,7 +52,7 @@ et mentionnée dans les notes de version de l'application.
 ## Contact
 
 Pour toute question relative à cette politique, vous pouvez contacter le
-développeur à : **joachim.technique@gmail.com**
+développeur à : **contact.ibon@gmail.com**
 
 ---
 *Cette politique a été rédigée pour la version 1.0.0 de Shopping List Scanner.
