@@ -56,4 +56,4 @@ développeur à : **joachim.technique@gmail.com**
 
 ---
 *Cette politique a été rédigée pour la version 1.0.0 de Shopping List Scanner.
-Hébergeur : [Lien](https://github.com/JoachimDi/shopping-list-scanner-docs/wiki/privacy).*
+Hébergeur : [Politique de confidentialité](https://github.com/JoachimDi/shopping-list-scanner-docs/wiki/privacy)*
